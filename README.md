@@ -1,1 +1,6 @@
 # STA-Questions
+
+1. During CTS, the capture clock arrives 100 ps later than the launch clock (positive skew).
+Given: Tcq = 100 ps, Tcomb = 400 ps, Tsetup = 50 ps, Tclk = 1 ns.
+What is the setup slack?
+
